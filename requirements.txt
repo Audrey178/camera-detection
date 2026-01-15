@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+redis
+redis[hiredis]
+databases[postgresql]
+ultralytics
+opencv-python
+numpy
+firebase-admin
+python-jose
+sqlmodel
+cloudinary
+pytz
